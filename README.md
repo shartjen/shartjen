@@ -1,16 +1,24 @@
-## Hi there 👋
+**Machine Learning Engineer (PhD Economics)** focused on turning research into practical AI applications with real-world impact. My work spans solving economic models (DSGEs), computational economics, exploring LLMs and their use cases, and reinforcement learning
 
-<!--
-**shartjen/shartjen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Python and PyTorch-based systems to translate theoretical models to tools and solutions that solve real-world problems. I like projects that connect quantitative rigor and hands-on implementation.
 
-Here are some ideas to get you started:
+As I complete my PhD, I am expanding my applied ML skills and exploring new areas where AI can have tangible impact. My goal is to contribute to innovative, collaborative environments that value rapid iteration and translating complex modeling insights into tools and solutions that solve real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This repository hosts my experiments, exercises, and projects, showcasing my development as I move from research-focused modeling toward applied machine learning and AI implementation.
+
+**Repositories** partially under construction, from RL course, PhD, and private interest.
+
+**Main Repos**:
+
+* Tennis-MADDPG --- A project from my RL course, teaching training two agents to play tennis in a cooperative game
+
+**Still to be added**:
+
+* DSGE-Solve --- Solving representative and heterogeneous agent economic models with ML
+* PromptPieces --- Experimenting with an Intermediate Prompt Layer for LLM Prompt Engineering 
+
+**More Repos**:
+
+* Tennis-MADDPG --- Same as above just adding PER
+* Navigation-Bananas --- Simper RL Exercise gathering bananas
+* Reacher-DDPG --- Creating a RL-DDPG agent to move a double-jointed robot arm
