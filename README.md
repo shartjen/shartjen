@@ -15,7 +15,7 @@ This repository hosts my experiments, exercises, and projects, showcasing my dev
 **Still to be added**:
 
 * DSGE-Solve --- Solving representative and heterogeneous agent economic models with ML
-* PromptPieces --- Experimenting with an Intermediate Prompt Layer for LLM Prompt Engineering 
+* AI Tutor --- Eperimental AI Tutor with LLM back engine improving user-LLM interface
 
 **More Repos**:
 
