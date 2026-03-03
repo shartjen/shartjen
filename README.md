@@ -20,5 +20,5 @@ This repository hosts my experiments, exercises, and projects, showcasing my dev
 **More Repos**:
 
 * Tennis-MADDPG --- Same as above just adding PER
-* Navigation-Bananas --- Simper RL Exercise gathering bananas
+* Navigation-Bananas --- Simple RL Exercise gathering bananas
 * Reacher-DDPG --- Creating a RL-DDPG agent to move a double-jointed robot arm
