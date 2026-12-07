@@ -1,4 +1,4 @@
-**Machine Learning Engineer (PhD Economics)** focused on turning research into practical AI applications with real-world impact. My work spans solving economic models (DSGEs), computational economics, exploring LLMs and their use cases, and reinforcement learning
+**Machine Learning Engineer / Data Scientist (PhD Economics)** focused on turning research into practical AI applications with real-world impact. My work spans solving economic models (DSGEs), computational economics, exploring LLMs and their agentic use cases, and reinforcement learning
 
 I build Python and PyTorch-based systems to translate theoretical models to tools and solutions that solve real-world problems. I like projects that connect quantitative rigor and hands-on implementation.
 
@@ -10,15 +10,15 @@ This repository hosts my experiments, exercises, and projects, showcasing my dev
 
 **Main Repos**:
 
-* Tennis-MADDPG --- A project from my RL course, teaching training two agents to play tennis in a cooperative game
+* Tennis-MADDPG --- A project from my RL course, training two agents to play tennis in a cooperative game
 
 **Still to be added**:
 
 * DSGE-Solve --- Solving representative and heterogeneous agent economic models with ML
-* AI Tutor --- Eperimental AI Tutor with LLM back engine improving user-LLM interface
+* MWE-DSGE-Solve --- MWE for solving representative and heterogeneous agent economic models with ML
 
 **More Repos**:
 
+* Reacher-DDPG --- Creating a RL-DDPG agent to move a double-jointed robot arm
 * Tennis-MADDPG --- Same as above just adding PER
 * Navigation-Bananas --- Simple RL Exercise gathering bananas
-* Reacher-DDPG --- Creating a RL-DDPG agent to move a double-jointed robot arm
